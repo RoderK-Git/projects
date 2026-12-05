@@ -72,6 +72,10 @@
 - Physical “victory” is impossible to assign. Their response to violence has changed.
 - **Aftermath is necessary.** What Guts' body can survive, what Femto's transformation means, what Casca chooses, what becomes of Falconia, and whether the God Hand order changes are still unresolved. Do not end the entire work as though the embrace alone answers them.
 
+## Optional epilogue — The Dream of Harmony
+
+After the main story's aftermath, the witch explains her intention to cultivate a dream of peace and genuine attachments despite the anticipated sacrifice. Nearly two centuries later, an ordinary scene of sincere happiness reveals or quietly includes a crimson Beherit. The story ends before her choice. See [the epilogue concept](05_epilogue.md).
+
 ## Visual motifs / proposed parallels
 
 | Earlier image | New image | Narrative significance |

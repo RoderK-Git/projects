@@ -63,6 +63,8 @@ Provisional backstory from the exploratory roleplay, subject to change:
 
 **Open issue:** a 650-year timeline, Yvaine/Slan's ascension and Eclipse cycles require auditing against canon. Do not silently present it as established chronology.
 
+Her optional long-term [epilogue](05_epilogue.md) explores the conscious cultivation of a dream of harmony and genuine loving relationships in anticipation of a possible future Eclipse. Her eventual choice is deliberately left unresolved.
+
 ## Casca — an autonomous future
 
 - Her well-being and ability to choose are central. She is not a reward or device to reconcile Guts and Griffith.
