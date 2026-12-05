@@ -49,7 +49,7 @@ This project is **speculative fan fiction**. The following distinctions protect 
 
 **B. Canon-only configuration:** distribute the observations across Schierke, Rickert, Daiba and Skull Knight. The theory is less concentrated, but Guts still invents the decisive move.
 
-**C. Crimson Beherit infiltration:** a possible earlier speculative concept that needs rigorous sacrifice/free-will rules and must not become a necessary deus ex machina.
+**C. Crimson Beherit infiltration:** developed as an optional [distant epilogue](05_epilogue.md). The witch knowingly cultivates a dream and genuine relationships over roughly two centuries. Whether she sacrifices them or refuses, and whether the system can be changed at all, remain deliberately unanswered.
 
 **D. Ambiguous ending:** the embrace changes Griffith personally but the metaphysical world is not instantly repaired. This may be more faithful to *Berserk*'s cost and uncertainty.
 
