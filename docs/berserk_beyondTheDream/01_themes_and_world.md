@@ -44,6 +44,8 @@ Earlier alternative: a person wholly devoted to a dream of transforming the syst
 
 This remains **an optional exploratory route**, not a requirement for the proposed finale. There are serious problems: the Eclipse demands sacrifice, the mechanics of appointment are not established enough to guarantee such a plan, and a benevolent dictatorship would contradict the thematic goal. We should not force this path merely because it is clever.
 
+The preferred development of this optional route is a distant, deliberately unresolved [epilogue](05_epilogue.md), not a mechanism that solves Guts' confrontation. The witch cultivates both her dream and sincere attachments over roughly two centuries, knowing the possible price.
+
 ## 6. The final reversal
 
 - Griffith once defeated Guts through superior technique; later Guts defeated Griffith and broke his sword.
