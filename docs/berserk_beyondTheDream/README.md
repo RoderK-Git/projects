@@ -18,6 +18,7 @@ The larger idea is that an order sustained by humanity's hunger for saviors, bla
 2. [Characters, relationships, and agency](02_characters.md)
 3. [Story progression and finale choreography](03_story_outline.md)
 4. [Canon boundaries, open questions, and alternatives](04_open_questions.md)
+5. [Epilogue — The Dream of Harmony](05_epilogue.md)
 
 ## Guiding constraints
 
