@@ -23,6 +23,8 @@ The underlying [cosmology](06_cosmology.md) treats causality as collective human
 5. [Epilogue — The Dream of Harmony](05_epilogue.md)
 6. [Cosmology — Humanity realizes itself](06_cosmology.md)
 
+7. [Story event timeline — five acts](07_event_timeline.md)
+
 ## Guiding constraints
 
 - **Guts remains the protagonist** and invents the decisive move; the original witch is a catalyst and investigator, not an all-knowing savior.
