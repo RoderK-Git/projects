@@ -12,6 +12,8 @@ Griffith, the strategist who once became irrational when Guts walked away, is un
 
 The larger idea is that an order sustained by humanity's hunger for saviors, blame, meaning and suffering might eventually cease to need a singular savior. Falconia could be a transitional achievement rather than a kingdom requiring eternal submission to Griffith.
 
+The underlying [cosmology](06_cosmology.md) treats causality as collective human self-realization: successive God Hand members embody dreams whose achievements and unintended consequences shape later generations.
+
 ## Documents
 
 1. [Narrative thesis and thematic architecture](01_themes_and_world.md)
@@ -19,6 +21,7 @@ The larger idea is that an order sustained by humanity's hunger for saviors, bla
 3. [Story progression and finale choreography](03_story_outline.md)
 4. [Canon boundaries, open questions, and alternatives](04_open_questions.md)
 5. [Epilogue — The Dream of Harmony](05_epilogue.md)
+6. [Cosmology — Humanity realizes itself](06_cosmology.md)
 
 ## Guiding constraints
 
