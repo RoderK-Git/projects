@@ -96,3 +96,7 @@ After the main story's aftermath, the witch explains her intention to cultivate 
 - Guts' strategy should be legible in retrospect but not announced in advance.
 - Resist explanatory monologues during the final sequence. Gesture, panel composition and silence carry the narrative.
 - Avoid an instant, universally accepted happy ending. Leave room for anger, consequences and repair.
+
+## Expanded chronology
+
+See [the 30-event timeline](07_event_timeline.md) for the latest provisional ordering, including the Beherit temptation, early Falconia visit, Slan's revelation and the four possible factors behind Femto's injury. This expands the outline without fixing chapter boundaries.
