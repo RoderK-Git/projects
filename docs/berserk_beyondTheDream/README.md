@@ -24,6 +24,7 @@ The underlying [cosmology](06_cosmology.md) treats causality as collective human
 6. [Cosmology — Humanity realizes itself](06_cosmology.md)
 
 7. [Story event timeline — five acts](07_event_timeline.md)
+8. [Emily, inherited openness, and Guts' development](08_emily_and_character_development.md)
 
 ## Guiding constraints
 
