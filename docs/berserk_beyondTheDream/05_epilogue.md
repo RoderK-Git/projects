@@ -10,6 +10,8 @@ After witnessing Guts' confrontation with Griffith, she considers a different wa
 
 She deliberately nurtures this dream through meditation, sustained reflection and practical work toward peaceful coexistence. It must become a genuine longing, not merely a rational hypothesis or a rehearsed formula. Whether such preparation can attract a Beherit or alter the God Hand remains speculative.
 
+Under the [expanded cosmology](06_cosmology.md), she may not need to rewrite the entire mechanism: her dream could influence the evolving God Hand, potentially succeeding Slan and extending radical freedom into mutual respect. This is a possibility, not a guaranteed appointment or improvement. Even harmony can become oppressive if absolutized.
+
 ## The price she knowingly prepares for
 
 She understands that the path to the God Hand may require sacrificing those most precious to her. With this knowledge, she deliberately opens herself to warm human relationships, cultivates them and allows herself to love people sincerely.

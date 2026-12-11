@@ -19,6 +19,8 @@
 - A potentially more convincing echo of the rescue from the dungeon: Griffith catches or embraces the physically broken Guts. A second liberation, this time from the prison of the dream.
 - **Unresolved:** What exactly happens to the God Hand member, his powers, his relationship to the Moonlight Boy and Falconia? No easy declaration that a hug erases the Eclipse.
 
+Griffith may consciously relinquish his office after the spontaneous embrace; see [cosmology](06_cosmology.md#griffith--the-kingdom-and-the-possibility-of-departure).
+
 ## Schierke — earned trust instead of another spell
 
 - Has entered and witnessed Guts' inner struggle and has repeatedly protected him against the armor's effects.
@@ -64,6 +66,10 @@ Provisional backstory from the exploratory roleplay, subject to change:
 **Open issue:** a 650-year timeline, Yvaine/Slan's ascension and Eclipse cycles require auditing against canon. Do not silently present it as established chronology.
 
 Her optional long-term [epilogue](05_epilogue.md) explores the conscious cultivation of a dream of harmony and genuine loving relationships in anticipation of a possible future Eclipse. Her eventual choice is deliberately left unresolved.
+
+## Slan / Yvaine and Void — hypothetical human dreams
+
+Slan embodies radical liberation rather than merely sexuality; Void seeks lawfulness and meaning rather than arbitrary suffering. Their proposed histories, evolving roles and the witch's possible succession to Slan are developed in [the cosmology](06_cosmology.md). Ubik and Conrad remain open.
 
 ## Casca — an autonomous future
 
