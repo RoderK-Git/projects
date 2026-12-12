@@ -20,6 +20,28 @@ At the encounter, Slan recognizes Emily by name and remarks on her company with 
 
 Leave the relative weight of upbringing, sacrifice, survival and gratitude unresolved. No explanatory monologue or obligatory forgiveness. Slan may show genuine maternal pride in a daughter who has crossed boundaries to preserve her autonomy. Emily's Brand can also attest to the genuine bond that once existed; the sacrifice does not erase it. Guts and Schierke must confront this contradiction themselves.
 
+## Visual character design
+
+**A physically withered body inhabited by a remarkably vital person.**
+
+Emily appears approximately 35–40 years old, although her actual lifespan spans centuries. Her appearance should subtly reflect the necromantic maintenance of her body rather than conventional frailty or an ideal of eternal youth.
+
+- Very lean, angular anatomy; prominent collarbones, hollow cheeks, visible tendons and pronounced joints.
+- Especially bony hands, with long slender fingers and clearly defined knuckles. These are a recurring visual signature.
+- Long light hair, pale skin, freckles and small natural skin irregularities; mature, distinctive facial features and alert, expressive eyes.
+- A dark hooded cloak, as in the initial concept, over simple period-appropriate clothing.
+- Upright posture, fluid and precise movements, lively gestures, expressive facial reactions, humor and intellectual curiosity. No habitual trembling, stooping or shuffling. Physical appearance must not imply mental or behavioral exhaustion.
+
+The Perchance concept studies explored the combination of an emaciated appearance and beauty. The latest third study is the preferred anatomical direction: angular mature face, pronounced cheekbones, slender neck and skeletal-looking hands, paired with an attentive gaze. Its face evokes the user's association with Michelle Pfeiffer's Lamia in *Stardust*, as an aesthetic reference rather than a likeness requirement. The initial hooded study remains a clothing reference. These are provisional visual directions, not a finalized model sheet.
+
+Unlike Lamia, Emily does not fear physical deterioration or seek to restore an idealized youthful appearance. Blood sustains her existence; it should not automatically produce a visible rejuvenation. She inhabits her body naturally and does not hide or apologize for it. Her appearance can remain unsettling without implying cruelty, suffering or moral corruption.
+
+### Visual storytelling
+
+Use the hands in recurring close-ups: resting on Schierke's shoulder to prevent an unnecessary attack, gently touching the dog-like demon, turning a book's pages, or gesturing enthusiastically during a discovery. The same anatomy can initially seem threatening and later convey tenderness without changing. Her vitality is expressed through action, thought and expression, not physical restoration.
+
+A visual parallel with Skull Knight reflects two different ways of evading natural death. A contrast with Griffith is also possible: his seemingly flawless appearance and controlled demeanor versus Emily's visibly altered body and spontaneous, animated presence. Neither appearance alone establishes moral character.
+
 ## Early encounters and gradual revelation
 
 - Skull Knight senses a demonic presence and challenges someone hidden nearby. He recognizes Emily: “Hmph. The occultist.” She laughs: “Says the skull.” She sought him as a witness to the last Eclipse. His report of Casca's condition and Guts' potential initially makes her more interested in Casca than another prospective butcher. Observing Guts' care for Casca changes that assessment.
