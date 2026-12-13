@@ -1,4 +1,4 @@
-# Batter Barney
+# Batter Barney vs. vertical Saucers
 
 **Genre:** 2.5D-Action-Plattformer  
 **Engine:** Godot 4.6  
@@ -23,6 +23,13 @@ Hinter der absurden Baseball-Welt verbirgt sich eine kosmische Wirklichkeit, der
 
 ### Die Invasion der Erde
 
+Das Intro dient zugleich als organisches Tutorial und stellt die zentralen Figuren vor. Barney und Pip erklimmen eines der höchsten Häuser. Zunächst werden statische Ziele horizontal und in der Tiefe beschossen, anschließend langsam näher kommende, rotierende sowie horizontal und vertikal bewegte Saucers, zunächst ohne Gegenfeuer. Die Attrappen hängen sichtbar an Fäden vom Himmel und fallen nach ihrer Zerstörung herunter: billige Köder innerhalb der Handlung und zugleich B-Movie-Inszenierung.
+
+Das Alien erscheint, empfindet die Atari-Space-Invaders-Geräusche als nervig und öffnet die Hintergrundgrafik wie einen Wartungsschrank, um den Sound umzuschalten. Barney nimmt das Problem kaum wahr. Das Alien ist ein erster Zwischenboss, der nicht durch Bälle, sondern durch direkte horizontale und vertikale Schläge besiegt wird. Resistente Armschienen schützen abwechselnd oben oder seitlich. Das Alien hasst diesen wiederkehrenden Teil des Zyklus. Die direkten Schläge nehmen zugleich Pips späteres Opfer spielmechanisch vorweg.
+
+Nach weiteren abgeschossenen Saucers kehrt das Alien mit Gwendolyn auf dem Rücksitz zurück: „Jedes gute Spiel braucht eine Jungfrau in Not.“ Gwen: „Jungfrau. Ha ha ha!“ Alien: „Wir brauchen noch eine Kuh.“ Dann fliegt es davon.
+
+
 Die Erde wird von außerirdischen Streitkräften angegriffen.
 
 Barney stellt sich der Invasion entgegen und macht sich auf den Weg, die Bedrohung abzuwenden.
@@ -32,6 +39,10 @@ Zu allem Überfluss wird auch seine Freundin Gwendolyn entführt.
 Damit beginnt eine klassische Rettungsgeschichte: Der Held muss die Welt retten und seine vermeintliche Jungfrau in Not befreien.
 
 Wobei Gwendolyn bereits über die Bezeichnung *Jungfrau* herzlich lachen kann.
+
+### Das Alien und die Reisebasis
+
+Das Alien kennt die wiederkehrenden Spielzyklen, ist von deren Routine gelangweilt und übernimmt die Entführung als seine Aufgabe. Es durchbricht die vierte Wand und hat Schwierigkeiten nachzuvollziehen, dass Barney alles zum ersten Mal erlebt. Das Raumschiff auf der Reise vom Mars in die Batter-Galaxie dient als Basis; Alien, Gwen und die von der Erde mitgenommene Kuh Gene (Fringe-Anspielung) bleiben an Bord. Das Alien kümmert sich um Gene, ist Gwens Freund und hat Zeit für sie, während Barney unterwegs ist. Eine bewusste Manipulation Barneys ist dafür nicht erforderlich.
 
 ### Gwendolyn
 
@@ -117,6 +128,9 @@ Damit beginnt die Geschichte von Neuem.
 
 ### Die ewige Zeitschleife
 
+Ein erneuter Durchlauf soll nicht ausdrücklich als New Game+ bezeichnet werden. Das Alien erinnert sich an die Zyklen; Barneys gegebenenfalls verlorene Nase kann als sichtbare Kontinuität bis zur maskenlosen Darstellung des Imperators dienen. Separate Spielerprofile sollen die jeweilige Zyklushistorie getrennt halten. Der vollständige tragische Abschluss soll trotz seiner Konsequenzen spektakulär und als Spielerlebnis lohnend inszeniert werden; harmonischere Abschlüsse bleiben durch bewusst unvollständige Aufgaben möglich.
+
+
 Barneys Abenteuer ist Teil einer ewigen Zeitschleife.
 
 Der Held bekämpft eine zukünftige Version seiner selbst und wird durch die Ereignisse seiner eigenen Geschichte schließlich zu genau diesem Gegner.
@@ -180,6 +194,9 @@ Der göttliche Pip ist somit zugleich der Schöpfer jener Wirklichkeit, in der s
 Seine Existenz besitzt keinen eindeutig bestimmbaren zeitlichen Ursprung.
 
 ### Die Baseball-Galaxie
+
+Die vertikalen Saucers stammen aus einem vertikalen Universum. Pip hält dies für vollkommen plausibel und versucht es Barney zu erklären, übersteigt damit aber dessen Verständnis. Die Orientierung klassischer Untertassen mit ihrer Oberseite zum Spieler lässt sie wie Zielscheiben erscheinen und unterstützt unmittelbar die Baseball-Mechanik.
+
 
 Die Galaxie, in der *Batter Barney* spielt, wurde vom göttlichen Pip eigens für Barney gestaltet.
 
@@ -245,19 +262,15 @@ Der bewusst absurde Name entspricht dem humoristischen Grundton von *Batter Barn
 
 Der Spieler steuert Barney durch unterschiedliche Welten und setzt seinen Baseballschläger ein, um Gegner zu bekämpfen und Hindernisse zu überwinden.
 
-Das zentrale Gameplay basiert auf dem gezielten Schlagen von Bällen.
-
-Dabei spielen sowohl die Schlagrichtung als auch das Timing eine wichtige Rolle.
+Spielspaß steht an erster Stelle. Schon das bloße Schwingen und Herumschlagen soll sich so natürlich und befriedigend anfühlen wie das freie Hüpfen in Mario 64. Ziel ist es, der mächtigste Baseballspieler des Universums zu werden – durch Beherrschung der Mechanik, nicht allein durch Ausrüstung.
 
 ### Steuerung und Schlagmechanik
 
-Barney kann seinen Baseballschläger aufladen, indem der Spieler die entsprechende Taste gedrückt hält.
+PC und Maus sind die primäre Zielplattform. Die beiden Maustasten stehen für horizontale und vertikale Schläge. Nah- und Fernkampf sind keine getrennten Modi: Entscheidend ist, was der Schläger trifft und in welchem Zustand es sich befindet. Ein Gegner kann sich nach einem direkten Treffer einkugeln und anschließend als Projektil dienen. Landschaftsobjekte und Mechanismen können gleichermaßen getroffen und als Werkzeuge oder Munition verwendet werden.
 
-Beim Loslassen führt Barney den Schlag aus.
+Charging erfolgt diskret und durch expliziten Spielerinput, nicht durch die Dauer des Haltens. Der Spieler hält den Schlagknopf, erhöht die Ladestufe durch weitere Eingaben und schlägt beim Loslassen. Eine gewählte Stufe bleibt zeitunabhängig erhalten. Herunterstufen ist nicht möglich; zum Zurücksetzen muss der Spieler schlagen (gegebenenfalls ins Leere) und neu laden. Die genaue Belegung zusätzlicher Eingaben bleibt offen und ist im Prototyp zu erproben.
 
-Die Schlagrichtung wird über die Maus bestimmt.
-
-Durch die Kombination aus Schlagstärke, Richtung und Timing können Bälle gezielt durch die Spielwelt befördert werden.
+Die Maus soll präzise und schnelle Konfigurationen erlauben; Controller-Kompatibilität ist kein Grund, die Mechanik zu beschneiden.
 
 #### Ebenenübergreifendes Schlagen
 
@@ -272,6 +285,18 @@ Damit erweitert sich die klassische Plattformer-Mechanik um eine räumliche Komp
 Eine Zielhilfe kann den nächstgelegenen geeigneten Ball berücksichtigen.
 
 Sie soll das präzise Treffen erleichtern, ohne die grundlegende Steuerung zu ersetzen.
+
+### Systemische Interaktivität und Leveldesign
+
+Schlägertypen, Umwelt, Mechanismen, Gegner und deren Zustände bilden ein kombinierbares System. Nah- und Fernkampf sowie Rätsel sollen sich organisch abwechseln. Rätsel können von Verfügbarkeit, Position und Zustand anderer Objekte abhängen. Jeder Planet bietet individuelle Interaktionen oder physikalische Bedingungen. Zweckfreie Interaktivität und Zerstörung sind ausdrücklich erwünscht, auch ohne Belohnung oder Fortschritt.
+
+Beispiele und Entwürfe:
+
+- Schneeplanet: Schneemänner mit Karottennasen, die Barney zur Heilung isst. Nach mehreren harmlosen Begegnungen kann ein Schneemann überraschend in die Kamera schnellen und Barney die Nase abbeißen. Barney blutet und flucht („Autsch! Das tut ja scheiße weh!“). Der Nasenverlust bleibt bestehen, ohne die Grundmechanik einzuschränken; NPC-Reaktionen sind denkbar.
+- Unterwasserwelt: langsamere Bewegung und höhere Sprünge. Eine anmutige Meerjungfrau in einer Höhle entpuppt sich als Zunge eines riesigen Tiefseefisches; die Höhle ist sein Maul, das zuschnappt. Ein Bosskampf am Gaumen ist denkbar.
+- Einhornwelt: Pastellfarben, Regenbögen und Zuckerwatte kontrastieren mit einer ernsthaften, fortgeschrittenen Kultur samt Architektur und Religion. Einheimische Lebewesen besitzen ein Horn; Barney wird die Passage verweigert. Gene als zweihörnige Kuh ist dort heilig. Zweihörnige Pferde als religiöse Bildnisse sind denkbar.
+
+Designrisiken: unbeabsichtigte Softlocks durch zerstörte notwendige Objekte vermeiden; Wechselwirkungen und natürliche Mehrfachlösungen im Prototyp prüfen.
 
 ### Pips Ausrüstungsübersicht
 
@@ -289,7 +314,20 @@ Im Verlauf des Spiels erhält Barney unterschiedliche Verbesserungen für seinen
 
 Diese erweitern seine Möglichkeiten im Kampf und beim Überwinden von Hindernissen.
 
-Der goldene Schläger bildet schließlich die ultimative Waffe, mit der der finale Gegner besiegt werden kann.
+Die Schläger erweitern die Anwendungsmöglichkeiten der zwei grundlegenden Schläge:
+
+- **Standard:** gewöhnliche direkte Schläge und Projektile.
+- **Piercing:** durchschlägt mehrere Ziele auf gerader Linie; möglicherweise Upgrade des Standardschlägers statt eigener Typ.
+- **Elementar:** elementare Effekte mit diskreten Intensitätsstufen. Mehr ist nicht immer besser: Ein Ziel soll etwa nur entzündet und nicht sofort vollständig verbrannt werden.
+- **Multi:** mehrere Projektile in einer kreisförmigen Formation. Anzahl (beispielsweise maximal fünf), Rotation und Radius sind kontrollierbar. Der Spieler muss etwa drei Projektile unabhängig vom Timing auswählen können. Gegner oder Schalter können gleichzeitige Treffer auf mehreren kreisförmig angeordneten Zielen verlangen.
+- **Homing:** selbstständig zielverfolgende Projektile.
+- **Gold:** kombiniert Multi, Elementar, Piercing und Homing; Projektilanzahl und Elementarstufe sind unabhängig konfigurierbar. Er wird erst unmittelbar vor dem finalen Boss erlangt.
+
+### Finaler Bosskampf
+
+Der Imperator führt ebenfalls einen goldenen Schläger. Der komplexe Kampf prüft die Beherrschung der zuvor erlernten Mechaniken. Barney wird zum mächtigsten Baseballspieler des Universums, indem er einen Gegner mit gleichwertiger Ausrüstung übertrifft.
+
+Die bevorstehenden Angriffe sollen durch visuelle Effekte am Schläger und an den Projektilen lesbar sein, etwa ein brennender Schläger und drei kreisende Orbs. Dieselbe visuelle Sprache für Barney und Imperator ermöglicht dem Spieler, sein bisheriges Wissen erstmals konsequent zur Abwehr einzusetzen. Die konkrete Darstellung von Radius, Rotation, Intensität, Piercing und Homing sowie die Lesbarkeit kombinierter Effekte sind noch zu erproben. Ein Duell mit gegenseitigem Zurückschlagen von Projektilen und dynamischer Nutzung der Arena ist ein möglicher Entwurf, keine festgelegte Bossmechanik.
 
 Viele Upgrades und Hilfsmittel wurden von Pip auf seiner eigenen Reise vorbereitet und versteckt. **Der goldene Schläger ist eine Ausnahme:** Er existiert bereits unabhängig von Pips Vorbereitungen; seine Herkunft ist noch ungeklärt.
 
@@ -421,6 +459,10 @@ Diese Mechaniken sind bislang lediglich konzeptionelle Möglichkeiten.
 
 Eine pathetische Stimme kündigt „A man … and his bat“ an. Zunächst erscheint eine Fledermaus (*bat*), die Barney mit seinem Baseballschläger aus dem Bild schlägt. Die Pointe lautet „THIS bat.“ Anschließend beginnt der eigentliche Gameplay-Trailer. Ein gelegentlicher Spitzname „Batman“ könnte im Intro durch Passanten in Sovic fallen; für die Vermarktung bleibt die Figur Batter Barney.
 
+### Titel, Boxart und Vermarktung
+
+Der vollständige Titel lautet *Batter Barney vs. vertical Saucers*. Title-Screen und Boxart sollen bewusst an ein B-Movie erinnern. Die niedrige Erwartungshaltung ist Teil der Vermarktungsstrategie: Das Spiel soll sie durch Spielspaß und unerwartete erzählerische Tiefe übertreffen. Mundpropaganda ist ausdrücklich Teil dieser Strategie; das Risiko, dass die Aufmachung Interessenten abschreckt, wird bewusst in Kauf genommen.
+
 ### Humor als Grundton
 
 *Batter Barney* ist deutlich humoristischer angelegt als andere Geschichten des gemeinsamen Universums.
@@ -509,14 +551,15 @@ Der Pip-Stone ist in anderen Geschichten meist kein zentrales Thema, sondern ein
 - Gestaltung des Ruinenraums, der Barriere und der Inschrift am goldenen Schläger
 - Herkunft und Geschichte des goldenen Schlägers
 - Inszenierung von Pips Opfer
-- Ablauf des finalen Kampfes
+- Konkreter Ablauf und Arena des finalen Kampfes; visuelle Lesbarkeit kombinierter Ladungen
 - Genaue Gestaltung der Enthüllung um den Imperator
 - Inszenierung von Gwendolyns endgültigem Abschied
 - Ausgestaltung des ultimativen Abspanns
 
 ### Gameplay
 
-- Konkrete Baseballschläger-Upgrades
+- Konkrete Werte, Grenzen und Wechselwirkungen der Schlägertypen und Upgrades; Piercing als eigener Typ oder Standard-Upgrade
+- Ergonomische Eingabebelegung für Charging, Multi-Rotation, Radius und unabhängige Parameter des goldenen Schlägers
 - Weitere Schlag- und Bewegungsmechaniken
 - Gegnerarten und Bosskämpfe
 - Gestaltung der einzelnen Welten
