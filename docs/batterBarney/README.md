@@ -25,7 +25,7 @@ Hinter der absurden Baseball-Welt verbirgt sich eine kosmische Wirklichkeit, der
 
 Das Intro dient zugleich als organisches Tutorial und stellt die zentralen Figuren vor. Barney und Pip erklimmen eines der höchsten Häuser. Zunächst werden statische Ziele horizontal und in der Tiefe beschossen, anschließend langsam näher kommende, rotierende sowie horizontal und vertikal bewegte Saucers, zunächst ohne Gegenfeuer. Die Attrappen hängen sichtbar an Fäden vom Himmel und fallen nach ihrer Zerstörung herunter: billige Köder innerhalb der Handlung und zugleich B-Movie-Inszenierung.
 
-Das Alien erscheint, empfindet die Atari-Space-Invaders-Geräusche als nervig und öffnet die Hintergrundgrafik wie einen Wartungsschrank, um den Sound umzuschalten. Barney nimmt das Problem kaum wahr. Das Alien ist ein erster Zwischenboss, der nicht durch Bälle, sondern durch direkte horizontale und vertikale Schläge besiegt wird. Resistente Armschienen schützen abwechselnd oben oder seitlich. Das Alien hasst diesen wiederkehrenden Teil des Zyklus. Die direkten Schläge nehmen zugleich Pips späteres Opfer spielmechanisch vorweg.
+Das Alien erscheint und begrüßt Barney mit seinem charakteristischen, beiläufigen „Hey, Barney.“ Es empfindet die Atari-Space-Invaders-Geräusche als nervig und öffnet die Hintergrundgrafik wie einen Wartungsschrank, um den Sound umzuschalten. Barney nimmt das Problem kaum wahr. Das Alien ist ein erster Zwischenboss, der nicht durch Bälle, sondern durch direkte horizontale und vertikale Schläge besiegt wird. Resistente Armschienen schützen abwechselnd oben oder seitlich. Das Alien hasst diesen wiederkehrenden Teil des Zyklus. Die direkten Schläge nehmen zugleich Pips späteres Opfer spielmechanisch vorweg.
 
 Nach weiteren abgeschossenen Saucers kehrt das Alien mit Gwendolyn auf dem Rücksitz zurück: „Jedes gute Spiel braucht eine Jungfrau in Not.“ Gwen: „Jungfrau. Ha ha ha!“ Alien: „Wir brauchen noch eine Kuh.“ Dann fliegt es davon.
 
@@ -49,6 +49,10 @@ Das Alien kennt die wiederkehrenden Spielzyklen, ist von deren Routine gelangwei
 Robert ist einer von unzähligen Klonen mit kollektivem Bewusstsein. Jeder einzelne heißt Robert; eine Nummerierung ist nicht erforderlich. Die Roberts stellen nach einem Durchlauf den ursprünglichen Zustand der Batter-Galaxie wieder her, reparieren die Spielwelt und bringen beispielsweise den goldenen Schläger des bisherigen Imperators zurück in den Tempel. Was Barney als Abenteuer erlebt, ist für Robert wiederkehrende Arbeit.
 
 Die Existenz der Klone und ihres kollektiven Bewusstseins soll erst im finalen Level enthüllt werden. Vorher können beiläufige Hinweise platziert werden, die erst rückblickend verständlich werden.
+
+Robert begrüßt vertraute Figuren stets mit „Hey, <Name>.“ (etwa „Hey, Barney.“ oder „Hey, Pip.“), bereits bei der ersten Begegnung auf der Erde. Für ihn ist es keine erste Begegnung. Alle Roberts teilen dieselbe Freundschaft und dasselbe Wissen simultan; Barney ist mit Robert als Ganzem befreundet. Viele Roberts wirken bereits unsichtbar an der Erdinvasion mit. Einzelne können andernorts auftreten, ohne dass Spieler oder Barney zunächst ihre Identität hinterfragen. Keine erzwungenen Hinweise oder Gags.
+
+Robert kennt die Abläufe des Zyklus und weiß, dass Pip die Planeten vor Barney besucht und dessen Weg vorbereitet. Von Pips Göttlichkeit weiß er nichts. Kollektives Bewusstsein bedeutet keine Allwissenheit.
 
 #### Kinderbuch: Robert eRobert die Welt
 
@@ -104,7 +108,7 @@ Er ist Barney nahezu bedingungslos ergeben und stellt dessen Wohlergehen über s
 
 Der reguläre Abschluss von Barneys Abenteuer ist möglich, ohne Pip zu erschlagen oder sämtliche Forderungen Gwendolyns zu erfüllen.
 
-Für den verborgenen Abschluss und die Freischaltung von **Pips eigenem Playthrough** muss der Spieler dagegen Gwendolyns Nebenmissionen erfüllen, den goldenen Schläger erlangen und den Imperator besiegen. Die genauen Freischaltbedingungen sind noch auszuarbeiten.
+Für den verborgenen Abschluss und die Freischaltung von **Pips eigenem Playthrough** muss der Spieler dagegen Gwendolyns Nebenmissionen erfüllen, den goldenen Schläger erlangen und den Imperator besiegen. Pips Abenteuer wird erst nach einem vollständigen 100-%-Durchlauf freigeschaltet; die konkreten Kriterien der Vollständigkeit sind noch auszuarbeiten.
 
 Der Spieler kann jederzeit auf diesen Weg verzichten. Pip selbst erklärt lediglich, dass der goldene Schläger für den Sieg über den Imperator nötig ist – nicht, dass dieser Sieg zwingend errungen werden muss. Das Spiel soll diese moralische Alternative nicht ausdrücklich kommentieren. Der Wunsch, wirklich alles zu sehen, treibt den Spieler womöglich dazu, Entscheidungen zu treffen, deren Gemeinheit er längst erkannt hat.
 
@@ -246,7 +250,7 @@ Der Stein spielt eine entscheidende Rolle bei der Orchestrierung besonderer Erei
 
 Mit seiner Hilfe hält Pip auch Barneys ewige Zeitschleife aufrecht.
 
-Die Erschaffung des Pip-Stones erfolgt im ultimativen Abspann des Spiels.
+Die Erschaffung des Pip-Stones erfolgt in der Post-Credits-Sequenz von Pitcher Pip's fabulous Adventures.
 
 Da die Zeit keiner festen linearen Abfolge unterliegt, existiert das Artefakt bereits während der vorhergehenden Spielhandlung.
 
@@ -355,6 +359,8 @@ Auf dem Planeten bzw. in der Residenz des Imperators begegnet Barney massenhaft 
 
 Im Hintergrund läuft die Produktionsmaschinerie weiterer Roberts. Die industrielle Klonproduktion enthüllt Roberts wahre Natur. Neu produzierte Roberts verfügen durch das kollektive Bewusstsein bereits über das nötige Wissen. Als Inszenierungsidee können andere Roberts unbeirrt ihren Aufgaben nachgehen oder Schäden beseitigen, während Barney kämpft.
 
+Die Enthüllung beginnt mit einzelnen friedlichen Arbeiter-Roberts in der Residenz, deren Anwesenheit Barney bereits irritiert, da Robert ein etabliertes Crewmitglied ist. In immer kürzeren Intervallen begegnet er weiteren Roberts. Ihr unverändertes, freundliches „Hey, Barney.“ wird durch Wiederholung und Kontext zum Psycho-Horror-Mantra. Die Produktionsanlagen lösen das Rätsel schließlich auf. Arbeiter-Roberts bleiben friedlich und können optional erschlagen werden; weitere Arbeiter begrüßen Barney unverändert. Kämpfende Roberts können schlicht ihren Job als Verteidiger erfüllen; Barneys zunehmender Kontrollverlust kann seine Gewalt zusätzlich motivieren. Pips Tod und die Residenz bereiten Barneys psychischen Zerfall vor, Gwens Abschied ist der letzte Auslöser für die nächste Invasion samt Entführung.
+
 ### Finaler Bosskampf
 
 Der Imperator führt ebenfalls einen goldenen Schläger. Der komplexe Kampf prüft die Beherrschung der zuvor erlernten Mechaniken. Barney wird zum mächtigsten Baseballspieler des Universums, indem er einen Gegner mit gleichwertiger Ausrüstung übertrifft.
@@ -395,11 +401,11 @@ Pip existiert bereits während seiner Kindheit weitgehend unabhängig vom gewöh
 
 ---
 
-## Alternativer Spielmodus: Pitcher Pip
+## Pitcher Pip's fabulous Adventures
 
 ### Konzept
 
-Neben Barneys eigentlichem Abenteuer ist ein zusätzlicher Spielmodus mit Pitcher Pip denkbar.
+Pitcher Pip's fabulous Adventures ist das eigenständige zweite Abenteuer und die substanzielle Belohnung für den vollständigen 100-%-Durchlauf von Barney.
 
 Er wird durch Barneys verborgenen Abschluss als eigenständiger zweiter Playthrough freigeschaltet.
 
@@ -485,7 +491,48 @@ Diese Mechaniken sind bislang lediglich konzeptionelle Möglichkeiten.
 
 ---
 
+### Robert aus Pips Perspektive
+
+Robert begrüßt auch Pip mit „Hey, Pip.“. Pip kann aufgrund seines wissenschaftlichen Mindsets andere Dialogoptionen erhalten und Roberts kollektives Bewusstsein näher erforschen. Mögliche Fragen betreffen simultane Sinneseindrücke, Individualität, Ursprung und den Verlust einzelner Körper. Die Antworten bleiben auszuarbeiten. Chronologisch finden diese Gespräche vor Barneys Enthüllung statt, für den Spieler jedoch danach. Robert kennt Pips Göttlichkeit nicht.
+
+### Finale und Post-Credits-Sequenz
+
+Pips Abenteuer endet zunächst mit seinem Erschlagenwerden durch Barney. Die Credits rollen; auch Pips Leiche bzw. Überreste sind Teil des Aufräumens. Nach dem vermeintlichen Ende taucht Pips Bewusstsein wieder auf. Er erkennt seine bereits bestehende Göttlichkeit. Ein möglicher Übergang führt zurück zum Anfang: alles weiß, zunächst Stille, dann Urknall und Einsetzen der Musik.
+
+Die Schöpfung des Universums einschließlich der Batter-Galaxie wird emotional inszeniert, möglicherweise aus Pips Ego-Perspektive, mit dirigierenden Handbewegungen. Musikalische Referenzen für die emotionale Wirkung sind „Illusion“ aus Hellblade: Senua's Sacrifice und „Weight of the World“ aus NieR: Automata; keine Festlegung auf die Verwendung dieser Stücke. Die Musik soll berühren und die Schöpfung tragen, nicht bloß Macht feiern.
+
+Ein extremer Zoom-out offenbart, dass das gesamte Universum im Pip-Stone liegt, den Pip in seiner Hand oder seinem Pitcher-Handschuh hält. Vor dem Satz herrscht absolute Stille.
+
+> „Sei ihr Herz.“
+
+Pip schickt den Stein auf die Reise (Verbindung zu Elena Prime, ohne ausdrückliche Erklärung). Der Stein schwebt gemächlich davon, die Kamera schaut ihm hinterher. Kein erzwungener Übergang zum Titelbildschirm. Erst ein Tastendruck zeigt einen dezenten Hinweis, eine Taste länger gedrückt zu halten, um zurückzukehren. Der Spieler bestimmt selbst, wie lange er in der Stille verweilt.
+
+## Optionales Spaß-Gimmick: Gene's ingenious Journey
+
+Nur falls ausreichend Entwicklungszeit bis zum Release verbleibt; kein verpflichtender Releaseumfang. Nach Pips Abenteuer könnte unangekündigt ein Sonic-artiger Highspeed-Plattformer mit Gene freigeschaltet werden, gegebenenfalls nur ein kurzer Level. Gene ist eine scheinbar gewöhnliche Kuh, die unbeobachtet mit Mach 2 unterwegs ist. Instantaner Wechsel zwischen Mach 2 und Stillstand in beide Richtungen, ohne Beschleunigung, Bremsen oder nötige Laufanimation. Keine Erklärung des Phänomens erforderlich.
+
+Beobachter in der Nähe können Gene zum Stillstand zwingen. Beispiel: Eine stereotypische Oma mit Rollator schleicht an der Weide vorbei und betrachtet Gene. Gene bleibt kuhl und kaut gelassen weiter, während der Spieler warten muss. Sobald niemand mehr hinsieht, geht es sofort mit Mach 2 weiter. Als mögliche Inszenierung stoppt die schnelle Musik abrupt zugunsten von Weidegeräuschen und setzt danach an derselben Stelle wieder ein. Keine Möglichkeit zur Beschleunigung der Wartezeit und kein Zeitbonus sind passende, noch nicht verbindliche Designideen.
+
+Das Gimmick spielt erneut mit falschen Erwartungen und Wahrnehmung: Wer weiß, was Kühe tun, wenn niemand hinsieht? Zugleich vermittelt es spielmechanisch Geduld und innere Ruhe, ohne pädagogischen Dialog. Gene braucht keine Charakterentwicklung; der Spieler lernt gegebenenfalls, Stillstand zu akzeptieren. Sie rennt aus Freude am Rennen und bleibt aus Gelassenheit stehen. Diablo hatte ein Kuhlevel, Batter Barney eine Überschall-Kuh.
+
+---
+
 ## Erzählweise und Inszenierung
+
+### Abspann und Wiederherstellung der Welt
+
+Während der Credits räumen Roberts die besuchten Planeten auf, reparieren Schäden und stellen den ursprünglichen Zustand wieder her. Dazu gehören das erneute Aufhängen der Saucers, das Zurückbringen des goldenen Schlägers in den Tempel und im vollständigen tragischen Durchlauf das beiläufige Wegwischen von Pips Überresten. Roberts behandeln dies als Routinearbeit.
+
+Entscheidend: Der Reset stellt den Zustand **vor Pips Vorbereitungen** wieder her. Pips Konstruktionen werden nicht repariert, sondern gegebenenfalls sogar abgerissen, auch wenn sie intakt sind. Dies kann aufmerksame Spieler zunächst irritieren und wird durch Pips Abenteuer rückblickend verständlich. Pip bereitet vor, Barney verändert, Robert setzt zurück.
+
+Bei früheren bzw. harmonischeren Enden erscheinen nur die zum jeweiligen Fortschritt passenden Aufräumszenen; keine Spoiler für spätere Ereignisse. Die Abspänne können so mit dem Fortschritt wachsen.
+
+### Wahrnehmung, Erwartungen und Offenheit
+
+Ein durchgängiges Motiv ist die Differenz zwischen Wahrnehmung und Wirklichkeit. Der Spieler soll offen für alles bleiben und mit allem rechnen können. Meerjungfrau, Einhornkultur, Robert, Barney, Pip und optional Gene unterlaufen jeweils naheliegende Annahmen. Nicht jedes Phänomen muss erklärt werden. Die Erwartungen an die Welt dürfen unterlaufen werden, während Steuerung und Spielmechanik verlässlich bleiben. NieR: Automata dient als Referenz für mehrere Perspektiven und unerwarteten Umfang innerhalb eines Spiels, nicht als Vorgabe für identische Mechaniken.
+
+Barney steht für das Beherrschen der Umwelt, Pip für deren Gestaltung und Gene für deren Akzeptanz. Gene verkörpert innere Ruhe ohne Belehrung; der Spieler muss sich gegebenenfalls zu seinem Glück zwingen lassen. Das optionale dritte Abenteuer bleibt dennoch primär ein Spaß-Gimmick.
+
 
 ### Trailer-Idee: „A man and his bat“
 
@@ -559,7 +606,7 @@ Die Verbindung wird in *Mistress of Time and Space* nicht ausdrücklich erklärt
 
 Der Pip-Stone ist ein wiederkehrendes Artefakt, das unterschiedliche Geschichten des gemeinsamen Universums miteinander verbindet.
 
-Seine Erschaffung durch den göttlichen Pip bildet einen wesentlichen Bestandteil des ultimativen Abspanns von *Batter Barney*.
+Seine Erschaffung durch den göttlichen Pip bildet den Abschluss von *Pitcher Pip's fabulous Adventures*.
 
 In anderen Geschichten tritt der Stein unter anderem als Energiequelle, Werkzeug oder Waffe auf.
 
