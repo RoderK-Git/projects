@@ -40,9 +40,35 @@ Damit beginnt eine klassische Rettungsgeschichte: Der Held muss die Welt retten 
 
 Wobei Gwendolyn bereits über die Bezeichnung *Jungfrau* herzlich lachen kann.
 
-### Das Alien und die Reisebasis
+### Robert (das Alien) und die Reisebasis
 
 Das Alien kennt die wiederkehrenden Spielzyklen, ist von deren Routine gelangweilt und übernimmt die Entführung als seine Aufgabe. Es durchbricht die vierte Wand und hat Schwierigkeiten nachzuvollziehen, dass Barney alles zum ersten Mal erlebt. Das Raumschiff auf der Reise vom Mars in die Batter-Galaxie dient als Basis; Alien, Gwen und die von der Erde mitgenommene Kuh Gene (Fringe-Anspielung) bleiben an Bord. Das Alien kümmert sich um Gene, ist Gwens Freund und hat Zeit für sie, während Barney unterwegs ist. Eine bewusste Manipulation Barneys ist dafür nicht erforderlich.
+
+#### Robert ist Legion
+
+Robert ist einer von unzähligen Klonen mit kollektivem Bewusstsein. Jeder einzelne heißt Robert; eine Nummerierung ist nicht erforderlich. Die Roberts stellen nach einem Durchlauf den ursprünglichen Zustand der Batter-Galaxie wieder her, reparieren die Spielwelt und bringen beispielsweise den goldenen Schläger des bisherigen Imperators zurück in den Tempel. Was Barney als Abenteuer erlebt, ist für Robert wiederkehrende Arbeit.
+
+Die Existenz der Klone und ihres kollektiven Bewusstseins soll erst im finalen Level enthüllt werden. Vorher können beiläufige Hinweise platziert werden, die erst rückblickend verständlich werden.
+
+#### Kinderbuch: Robert eRobert die Welt
+
+Ein Exemplar des Kinderbuchs kann im Raumschiff oder in der Residenz des Imperators herumliegen, ohne ausdrückliche Erklärung. Der Titel geht auf den familiären Running Gag zurück, beliebige Personen und Gegenstände Robert zu nennen. Die noch nicht ausgearbeitete Buchidee sieht eine gewaltfreie Verwandlung der Welt in Robert vor.
+
+- Titel: **Robert eRobert die Welt**
+- Geschrieben von Robert
+- Illustriert von Robert
+- Verlegt im Robert-Verlag
+- © Robert
+
+Rezensionen auf der Rückseite:
+
+> „Ein Meisterwerk!“ – Robert
+>
+> „Ein Buch für die ganze Familie.“ – Robert
+>
+> „Ich konnte mich mit sämtlichen Figuren identifizieren.“ – Robert
+
+Zunächst erscheint dies als absurder Gag; nach der Enthüllung der Klone bekommt er eine zweite Bedeutung. Das Buch zeigt zugleich, dass Robert sich selbst beschäftigen kann und eigene Interessen jenseits seiner Aufgaben besitzt. Als weitere mögliche beiläufige Beschäftigung könnte Robert gegen sich selbst Schach spielen, obwohl das kollektive Bewusstsein die Absichten beider Seiten kennt. Er ist der Routine seiner Arbeit überdrüssig, nicht zwingend seiner Existenz. Seine Freundschaft mit Gwen ist nicht aus einem Bedürfnis nach Gesellschaft heraus erforderlich.
 
 ### Gwendolyn
 
@@ -322,6 +348,12 @@ Die Schläger erweitern die Anwendungsmöglichkeiten der zwei grundlegenden Schl
 - **Multi:** mehrere Projektile in einer kreisförmigen Formation. Anzahl (beispielsweise maximal fünf), Rotation und Radius sind kontrollierbar. Der Spieler muss etwa drei Projektile unabhängig vom Timing auswählen können. Gegner oder Schalter können gleichzeitige Treffer auf mehreren kreisförmig angeordneten Zielen verlangen.
 - **Homing:** selbstständig zielverfolgende Projektile.
 - **Gold:** kombiniert Multi, Elementar, Piercing und Homing; Projektilanzahl und Elementarstufe sind unabhängig konfigurierbar. Er wird erst unmittelbar vor dem finalen Boss erlangt.
+
+### Finaler Level: Residenz des Imperators
+
+Auf dem Planeten bzw. in der Residenz des Imperators begegnet Barney massenhaft Roberts als Kanonenfutter. Nach dem Erwerb des goldenen Schlägers dient dieses Level dem spielerischen Warmwerden mit dessen kombinierten Fähigkeiten, bevor der gleichwertig bewaffnete Imperator die tatsächliche Meisterschaft prüft. Unterschiedliche Gegnerformationen, Höhen und Entfernungen bieten Raum zum Experimentieren.
+
+Im Hintergrund läuft die Produktionsmaschinerie weiterer Roberts. Die industrielle Klonproduktion enthüllt Roberts wahre Natur. Neu produzierte Roberts verfügen durch das kollektive Bewusstsein bereits über das nötige Wissen. Als Inszenierungsidee können andere Roberts unbeirrt ihren Aufgaben nachgehen oder Schäden beseitigen, während Barney kämpft.
 
 ### Finaler Bosskampf
 
