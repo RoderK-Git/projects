@@ -22,6 +22,8 @@ This project is **speculative fan fiction**. The following distinctions protect 
 6. Griffith can undergo a human transformation and may eventually relinquish or lose his singular godlike position.
 7. The Skull Knight could choose restraint when faced with Rickert and a newly vulnerable Griffith.
 
+Additional hypotheses are developed in [the cosmology](06_cosmology.md): vacancies and voluntary departure, Slan's possible influence on apostolic freedom, Void's human dream and long tenure, and the witch's possible succession. Verify the four-member lineup at Femto's ascension and the sage legend; leave Ubik and Conrad's dreams open. No external canon audit has yet been performed.
+
 ## Character and continuity concerns
 
 - **Casca is underdeveloped in the current ending.** Give her a meaningful choice beyond existing as the person Guts rescues or Griffith harms.
